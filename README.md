@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+My name is CyberPhipser and I'm using this account just for ***learning purposes***.
+
 <!--
 **CyberPhipser/CyberPhipser** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
